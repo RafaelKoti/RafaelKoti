@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpeg" width="800"/>
+  <img src="albumMeteora.png" width="800"/>
 </p>
 
 <div align="center">
@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-<sub>D E V &nbsp; B A C K - E N D &nbsp; — &nbsp; L O N D R I N A &nbsp; / &nbsp; P R</sub></p>
+<sub>D E V &nbsp; B A C K - E N D &nbsp; — &nbsp; L O N D R I N A &nbsp; | &nbsp; P R</sub></p>
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&style=italic&weight=300&size=18&duration=2800&pause=900&color=888888&center=true&vCenter=true&width=600&lines=ラファエル;Rafael;" />
@@ -27,10 +27,10 @@
 Sou estudante de desenvolvimento de software, focado em criar experiências interativas e transformar ideias em projetos reais.
 Tenho grande interesse em desenvolvimento back-end, unindo lógica, criatividade e estética em tudo o que produzo.
 
-Atualmente estudo na Unicesumar, Londrina| PR e utilizo o Visual Studio Code como principal ferramenta de desenvolvimento.
+Atualmente estudo na Unicesumar, Londrina | PR e utilizo o Visual Studio Code como principal ferramenta de desenvolvimento.
 Estou sempre buscando evoluir, aprender novas tecnologias e aplicar conhecimento na criação de sistemas e projetos criativos.
 
-Seja bem-vindo ao meu GitHub..
+Seja bem-vindo ao meu GitHub...
 
 </p>
 
@@ -74,12 +74,12 @@ Seja bem-vindo ao meu GitHub..
 <div align="center">
 
 <sub>
-M A I S &nbsp; T O C A D A &nbsp; — &nbsp;  A D O 
+U M A — &nbsp; D A S &nbsp; — &nbsp;  M I N H A S &nbsp; — &nbsp; P R E F E R I D A S
 </sub>
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&style=italic&weight=300&size=18&duration=2800&pause=900&color=888888&center=true&vCenter=true&width=400&lines=Álbum+Single;Ado" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&style=italic&weight=300&size=18&duration=2800&pause=900&color=888888&center=true&vCenter=true&width=400&lines=Álbum+Meteora;Linkin Park" />
 
 </div>
 
@@ -90,32 +90,32 @@ M A I S &nbsp; T O C A D A &nbsp; — &nbsp;  A D O
 
 ```
 — FREQUÊNCIAS ———————————————————————————————————————————————   
-  01   Vivarium                          Ado       04:03
+  01   Fithing Myself                         Linkin Park      3:21
   
- 𝑨𝒓𝒆𝒌𝒂𝒓𝒂 𝒅𝒐𝒓𝒆𝒌𝒖𝒓𝒂𝒊 𝒕𝒂𝒕𝒕𝒂 𝒌𝒐𝒕𝒐 𝒅𝒂𝒓𝒐𝒖
-𝑲𝒖𝒈𝒖𝒎𝒐𝒕𝒕𝒂 𝒎𝒐𝒏𝒐𝒊𝒊 𝒘𝒂 𝒂𝒊𝒎𝒐 𝒌𝒂𝒘𝒂𝒓𝒂𝒛𝒖 𝒅𝒆
-𝑲𝒂𝒈𝒂𝒎𝒊 𝒈𝒂 𝒖𝒕𝒔𝒖𝒔𝒖 𝒘𝒂 𝒉𝒆𝒅𝒂𝒕𝒂𝒓𝒖 𝒓𝒊𝒔𝒐𝒖𝒛𝒐𝒖
-𝑩𝒖𝒌𝒊𝒚𝒐𝒖 𝒏𝒂 𝒚𝒖𝒃𝒊𝒔𝒂𝒌𝒊 𝒏𝒊 𝒌𝒚𝒐𝒖 𝒎𝒐 𝒕𝒆 𝒐 𝒌𝒂𝒌𝒆𝒕𝒂
-𝑫𝒂𝒓𝒆𝒌𝒂 𝒏𝒐 𝒌𝒐𝒕𝒐𝒃𝒂 𝒅𝒆 𝒉𝒊𝒕𝒐𝒓𝒊, 𝒕𝒔𝒖𝒎𝒂𝒃𝒊𝒌𝒊
-𝑺𝒉𝒐𝒖𝒈𝒂 𝒏𝒂𝒊 𝒏𝒆 𝒏𝒐𝒛𝒐𝒎𝒂𝒓𝒆𝒕𝒂 𝒌𝒐𝒕𝒐 𝒏𝒂𝒏𝒕𝒆 𝒏𝒂𝒊 𝒔𝒉𝒊
-𝑲𝒐𝒃𝒊𝒓𝒊𝒕𝒔𝒖𝒌𝒖 𝒂𝒌𝒂𝒊𝒓𝒐 𝒃𝒂𝒔𝒆𝒊 𝒏𝒐 𝒖𝒓𝒂 𝒅𝒆 𝒎𝒐𝒏𝒅𝒐𝒖
-「𝑲𝒆𝒌𝒌𝒂𝒏 𝒘𝒂 𝒕𝒐𝒌𝒖𝒃𝒆𝒕𝒔𝒖？」
-𝑵𝒂𝒓𝒂, 𝒉𝒂𝒋𝒊𝒎𝒆 𝒌𝒂𝒓𝒂 𝒎𝒂𝒈𝒂𝒊𝒎𝒐𝒏𝒐
-𝑲𝒂𝒏𝒂𝒆𝒕𝒂𝒊 𝒎𝒐𝒏𝒐 𝒕𝒐 𝒘𝒂 𝒉𝒊𝒌𝒊𝒌𝒂𝒆 𝒏𝒊
-𝑻𝒂𝒊𝒔𝒆𝒕𝒔𝒖 𝒏𝒂 𝒎𝒐𝒏𝒐 𝒐 𝒌𝒐𝒘𝒂𝒔𝒉𝒊𝒕𝒆 𝒌𝒊𝒕𝒆
-𝑲𝒐𝒖𝒌𝒂𝒊 𝒃𝒂𝒌𝒂𝒓𝒊 𝒅𝒆 𝒊𝒌𝒊 𝒈𝒂 𝒅𝒆𝒌𝒊𝒏𝒂𝒊 𝒌𝒂𝒓𝒂
-𝑲𝒂𝒏𝒋𝒐𝒖 𝒐 𝒔𝒖𝒕𝒆𝒕𝒆 𝒓𝒂𝒌𝒖 𝒏𝒊 𝒏𝒂𝒕𝒕𝒆
-𝑲𝒐𝒓𝒐𝒏𝒅𝒂 𝒂𝒕𝒐 𝒏𝒐 𝒌𝒊𝒛𝒖 𝒏𝒐 𝒏𝒂𝒐𝒔𝒉𝒊𝒌𝒂𝒕𝒂 𝒎𝒐
-𝑵𝒐𝒌𝒐𝒔𝒉𝒊𝒕𝒂 𝒂𝒚𝒂𝒎𝒂𝒄𝒉𝒊 𝒏𝒐 𝒌𝒖𝒊 𝒎𝒐 𝒔𝒉𝒊𝒓𝒂𝒏𝒂𝒊 𝒎𝒂𝒎𝒂
-𝑶𝒕𝒐𝒏𝒂 𝒏𝒊 𝒏𝒂𝒓𝒖 𝒏𝒐？
-           ↻ ◁ II ▷ ↺ 1:35 ───ㅇ───── 04:03
+ 𝑭𝒂𝒍𝒍𝒊𝒏𝒈 𝒇𝒓𝒐𝒎 𝒈𝒓𝒂𝒄𝒆, 𝑰 𝒘𝒂𝒕𝒄𝒉 𝒊𝒕 𝒂𝒍𝒍 𝒄𝒐𝒎𝒆 𝒂𝒑𝒂𝒓𝒕
+𝑲𝒏𝒐𝒘𝒊𝒏𝒈 𝑰 𝒄𝒐𝒖𝒍𝒅'𝒗𝒆 𝒄𝒉𝒂𝒏𝒈𝒆𝒅 𝒊𝒕 𝒂𝒍𝒍 𝒇𝒓𝒐𝒎 𝒕𝒉𝒆 𝒔𝒕𝒂𝒓𝒕
+𝑭𝒊𝒈𝒉𝒕𝒊𝒏𝒈 𝒎𝒚𝒔𝒆𝒍𝒇, 𝑰 𝒂𝒍𝒘𝒂𝒚𝒔 𝒍𝒐𝒔𝒆
+𝑭𝒊𝒈𝒉𝒕𝒊𝒏𝒈 𝒎𝒚𝒔𝒆𝒍𝒇, 𝑰 𝒂𝒍𝒘𝒂𝒚𝒔 𝒍𝒐𝒔𝒆
+𝑰 𝒅𝒊𝒅𝒏'𝒕 𝒘𝒂𝒏𝒕 𝒚𝒐𝒖 𝒕𝒐 𝒕𝒉𝒊𝒏𝒌 𝑰'𝒎 𝒘𝒐𝒓𝒏 𝒐𝒖𝒕 𝒔𝒐 𝒆𝒂𝒔𝒊𝒍𝒚
+𝑰 𝒘𝒊𝒔𝒉 𝑰'𝒅 𝒉𝒆𝒍𝒅 𝒊𝒕 𝒊𝒏, 𝒔𝒐 𝒚𝒐𝒖 𝒏𝒆𝒗𝒆𝒓 𝒌𝒏𝒆𝒘 𝒘𝒉𝒂𝒕 𝒃𝒖𝒊𝒍𝒕 𝒖𝒑 𝒊𝒏𝒔𝒊𝒅𝒆 𝒐𝒇 𝒎𝒆
+𝑵𝒐𝒘, 𝑰 𝒅𝒐𝒏'𝒕 𝒌𝒏𝒐𝒘 𝒉𝒐𝒘 𝒊𝒕 𝒐𝒗𝒆𝒓𝒇𝒍𝒐𝒘𝒔, 𝒔𝒑𝒊𝒍𝒍 𝒐𝒖𝒕 𝒖𝒏𝒘𝒊𝒍𝒍𝒊𝒏𝒈𝒍𝒚
+𝑩𝒖𝒕 𝒏𝒐𝒘, 𝒆𝒗𝒆𝒓𝒚𝒕𝒉𝒊𝒏𝒈 𝒕𝒉𝒂𝒕 𝑰 𝒍𝒆𝒂𝒓𝒏𝒆𝒅 𝒕𝒐 𝒉𝒂𝒕𝒆 𝒄𝒂𝒎𝒆 𝒐𝒖𝒕 𝒇𝒐𝒓 𝒚𝒐𝒖 𝒕𝒐 𝒔𝒆𝒆
+𝑰 𝒅𝒐𝒏'𝒕 𝒘𝒂𝒏𝒕 𝒚𝒐𝒖 𝒕𝒐 𝒑𝒓𝒐𝒎𝒊𝒔𝒆 𝒚𝒐𝒖 𝒄𝒂𝒏 𝒄𝒉𝒂𝒏𝒈𝒆 𝒆𝒗𝒆𝒓𝒚𝒕𝒉𝒊𝒏𝒈 𝒂𝒏𝒅 𝒎𝒂𝒌𝒆 𝒊𝒕 𝒃𝒆𝒕𝒕𝒆𝒓
+'𝑪𝒂𝒖𝒔𝒆 𝒚𝒐𝒖 𝒄𝒂𝒏 𝒃𝒆𝒕 𝑰'𝒎 𝒈𝒐𝒏𝒏𝒂 𝒆𝒏𝒅 𝒖𝒑 𝒓𝒖𝒊𝒏𝒊𝒏𝒈 𝒊𝒕 𝒇𝒐𝒓𝒆𝒗𝒆𝒓
+𝑨𝒏𝒅 𝒆𝒗𝒆𝒓𝒚𝒕𝒊𝒎𝒆 𝒚𝒐𝒖 𝒕𝒉𝒊𝒏𝒌 𝒚𝒐𝒖 𝒈𝒐𝒕 𝒆𝒗𝒆𝒓𝒚𝒕𝒉𝒊𝒏𝒈 𝒑𝒖𝒕 𝒃𝒂𝒄𝒌 𝒕𝒐𝒈𝒆𝒕𝒉𝒆𝒓
+𝑰 𝒆𝒏𝒅 𝒖𝒑 𝒎𝒂𝒌𝒊𝒏𝒈 𝒎𝒐𝒓𝒆 𝒓𝒆𝒈𝒓𝒆𝒕𝒔, 𝒎𝒂𝒌𝒊𝒏𝒈 𝒎𝒐𝒓𝒆 𝒓𝒆𝒈𝒓𝒆𝒕𝒔
+𝑭𝒂𝒍𝒍𝒊𝒏𝒈 𝒇𝒓𝒐𝒎 𝒈𝒓𝒂𝒄𝒆, 𝑰 𝒘𝒂𝒕𝒄𝒉 𝒊𝒕 𝒂𝒍𝒍 𝒄𝒐𝒎𝒆 𝒂𝒑𝒂𝒓𝒕
+𝑲𝒏𝒐𝒘𝒊𝒏𝒈 𝑰 𝒄𝒐𝒖𝒍𝒅'𝒗𝒆 𝒄𝒉𝒂𝒏𝒈𝒆𝒅 𝒊𝒕 𝒂𝒍𝒍 𝒇𝒓𝒐𝒎 𝒕𝒉𝒆 𝒔𝒕𝒂𝒓𝒕
+𝑭𝒊𝒈𝒉𝒕𝒊𝒏𝒈 𝒎𝒚𝒔𝒆𝒍𝒇, 𝑰 𝒂𝒍𝒘𝒂𝒚𝒔 𝒍𝒐𝒔𝒆
+𝑭𝒊𝒈𝒉𝒕𝒊𝒏𝒈 𝒎𝒚𝒔𝒆𝒍𝒇, 𝑰 𝒂𝒍𝒘𝒂𝒚𝒔 𝒍𝒐𝒔𝒆
+           ↻ ◁ II ▷ ↺ 1:35 ───ㅇ───── 3:21
 —————————————————————————————————————————————————————————————
 ```
 
 </td>
 
 <td width="40%" align="center" style="border: none;">
-  <img src="capa_album.jpeg" width="350"/>
+  <img src="cdmeteora.jpg" width="350"/>
 </td>
 
 </tr>
@@ -128,18 +128,18 @@ M A I S &nbsp; T O C A D A &nbsp; — &nbsp;  A D O
 
 <div align="center">
 
-*"愛を持ってペンサールを愛してください."*
+*"Against my will I stand beside my own reflection."*
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&weight=300&size=42&duration=3500&pause=1200&color=F0EDE6&center=true&vCenter=true&width=700&lines=A+D+O" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&weight=300&size=42&duration=3500&pause=1200&color=F0EDE6&center=true&vCenter=true&width=700&lines=L+I+N+K+I+N+-+P+A+R+K" />
 </div>
 <p align="center">
-  <sub><sup>T H E &nbsp; Q U E E N &nbsp; O F  &nbsp; J A P A N &nbsp;</sup></sub>
+  <sub><sup>N U &nbsp; M E T A L &nbsp; K I N G S</sup></sub>
 </p>
 
 <td width="40%" align="center" style="border: none;">
-  <img src="banner2.jpeg" width="800"/>
+  <img src="logo.jpg" width="800"/>
 </td>
 
-`VIVARUIM · DEV RAFAEL · LONDRINA`
+`DEV RAFAEL · LONDRINA`
 
 </div>
