@@ -79,8 +79,6 @@ U M A — &nbsp; D A S &nbsp; — &nbsp;  M I N H A S &nbsp; — &nbsp; P R E F 
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&style=italic&weight=300&size=18&duration=2800&pause=900&color=888888&center=true&vCenter=true&width=400&lines=Álbum+Meteora;Linkin Park" />
-
 </div>
 
 <table align="center" style="border: none;">
